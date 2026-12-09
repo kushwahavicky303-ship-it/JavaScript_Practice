@@ -16,3 +16,4 @@ else if(marks>=80){
 else{
     console.log("Grade C");
 }
+
